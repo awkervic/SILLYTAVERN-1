@@ -1,4 +1,8 @@
-# 小兄许 (Piney)
+# 酒馆管理
+
+个人 Windows 桌面版位于 [desktop](desktop/README.md)，包含角色卡编辑与导出、在线及本地模型聊天，以及自选数据目录。
+
+## 上游项目说明
 
 小兄许（Piney）是一个 SillyTavern 角色卡工作站。
 

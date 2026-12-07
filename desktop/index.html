@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>酒馆管理</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="ui.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">酒</span><span>酒馆管理</span></div>
+    <nav aria-label="主导航">
+      <button data-view="chat"><span aria-hidden="true">◈</span> 对话</button>
+      <button data-view="cards"><span aria-hidden="true">▤</span> 角色库</button>
+      <button data-view="models"><span aria-hidden="true">◉</span> 模型服务</button>
+      <button data-view="storage"><span aria-hidden="true">▱</span> 数据目录</button>
+    </nav>
+    <div class="rail-foot"><span></span> 本地工作区</div>
+  </aside>
+  <main id="main"></main>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="modal"></dialog>
+</body>
+</html>
